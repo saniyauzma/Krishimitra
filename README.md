@@ -31,7 +31,7 @@ Krishi Mitra is a full-stack agricultural assistant application featuring artifi
 
 ## Prerequisites
 
-* Python 3.11
+* Python 3.11 py --version
 * Node.js 18+ and npm
 * MongoDB instance (Local or MongoDB Atlas)
 * Pinecone database account
